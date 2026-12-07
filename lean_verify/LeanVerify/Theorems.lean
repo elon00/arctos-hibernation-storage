@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms arctos_hibernation_storage_reentrancy_blocked
+#print axioms arctos_hibernation_storage_underpaid_rejected
+#print axioms arctos_hibernation_storage_zero_owner_rejected
+#print axioms arctos_hibernation_storage_mint_preserves_cap
+#print axioms arctos_hibernation_storage_mint_conserves_supply_diff
+end LeanVerify
